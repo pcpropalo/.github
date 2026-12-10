@@ -1,9 +1,10 @@
 
 <pre>
-         === <b>os — one script — only single</b> ===
- <b><i>A collection of compact (30–170 KB) single-file utilities.
+          === <b>os — one script — only single</b> ===
+   <b><i>A set of compact (30–170 KB) single-file utilities.
  Each utility is one file — no build, no install, no setup.
-               Just download and run.</i></b>
+                Just download and run.</i></b>
+         
  <a href="https://github.com/pcpropalo/os-tools"><b>os-tools</b></a> Turn a running OS into one bootable file
  <a href="https://github.com/pcpropalo/os-fm"><b>os-fm</b></a>    Two-panel console file manager
  <a href="https://github.com/pcpropalo/os-pkg"><b>os-pkg</b></a>   Package manager — pacman frontend
