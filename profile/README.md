@@ -17,6 +17,6 @@
   <b>Support</b>
  <i>If you find these utilities useful, you can support
  the disabled author with a symbolic donation, no obligations:
-  - Donation details will appear once the collection reaches a 100 stars.
-  - Bug reports and patches are just as valuable.</i>
+ - The donation details will be added later.
+ - Bug reports and patches are just as valuable.</i>
 </pre>
