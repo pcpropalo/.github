@@ -1,6 +1,6 @@
 
 <pre>
-        === <b>os — one script — only single</b> ===
+        <h4>=== <b>os — one script — only single</b> ===
 <b><i>A collection of compact (30–170 KB) single-file utilities.
 Each utility is one file — no build, no install, no setup.
               Just download and run.</i></b>
@@ -18,5 +18,5 @@ Each utility is one file — no build, no install, no setup.
 <i>If you find these utilities useful, you can support
 the disabled author with a symbolic donation, no obligations:
 - Donation details will appear once the collection reaches a 100 stars.
-- Bug reports and patches are just as valuable.</i>
+- Bug reports and patches are just as valuable.</i></h4>
 </pre>
